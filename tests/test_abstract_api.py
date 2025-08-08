@@ -2,13 +2,6 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 
-from src.abstract_api import HeadHunterAPI
-
-
-@pytest.fixture
-def hh_api():
-    return HeadHunterAPI()
-
 
 def test_connect_success(hh_api, mocker):
     """Проверка успешное подключение к API"""

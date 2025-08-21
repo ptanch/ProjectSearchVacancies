@@ -71,11 +71,3 @@ class HeadHunterAPI(ConnectAPI):
             return response.json()["items"]
         else:
             raise ValueError(f"Ошибка при получении вакансий: {response.status_code}")
-
-
-if __name__ == "__main__":
-    api = HeadHunterAPI()
-    vacancies = api.get_vacancies(text="Python разработчик", area=1)
-
-    for v in vacancies[:5]:
-        print(v["name"], "-", v["area"]["name"])

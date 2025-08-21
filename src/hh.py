@@ -87,14 +87,3 @@ class Vacancy:
     def __repr__(self):
         return (f"Vacancy(name='{self.name}', salary={self.salary}, "
                 f"link='{self.link}')")
-
-
-if __name__ == "__main__":
-    v1 = Vacancy("Python разработчик", "https://hh.ru/vac1", 120000, "Опыт с Django")
-    v2 = Vacancy("Data Scientist", "https://hh.ru/vac2", None, "Опыт с ML")
-
-    print(v1)  # Vacancy(Python разработчик, 120000 руб)
-    print(v2)  # Vacancy(Data Scientist, 0 руб)
-
-    print(v1 > v2)  # True
-    print(v1 == v2)  # False

@@ -102,19 +102,3 @@ class Vacancy:
             "salary": self.salary,
             "description": self.description
         }
-
-
-if __name__ == "__main__":
-    storage = JSONVacancyStorage()
-
-    vacancies = [
-        Vacancy("Python Developer", "https://hh.ru/vacancy/123", 150000, "Опыт работы с Django"),
-        Vacancy("Frontend Developer", "https://hh.ru/vacancy/456", 120000, "React, TypeScript")
-    ]
-
-    storage = JSONVacancyStorage()
-
-    for v in vacancies:
-        storage.add_vacancies(v.to_dict())
-
-    print("Вакансии сохранены в файл:", storage._JSONVacancyStorage__filepath)
